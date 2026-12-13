@@ -1,0 +1,98 @@
+###
+GET http://localhost:8080/api/students
+
+###
+GET http://localhost:8080/api/students/1
+
+###
+POST http://localhost:8080/api/students
+Content-Type: application/json
+
+{
+  "name": "Nusrat Jahan",
+  "email": "nusrat@university.edu",
+  "phone": "01711000004",
+  "department": "BBA"
+}
+
+###
+PUT http://localhost:8080/api/students/4
+Content-Type: application/json
+
+{
+  "name": "Nusrat Jahan",
+  "email": "nusrat@university.edu",
+  "phone": "01711000004",
+  "department": "CSE"
+}
+
+###
+DELETE http://localhost:8080/api/students/4
+
+###
+GET http://localhost:8080/api/courses
+
+###
+GET http://localhost:8080/api/courses/1
+
+###
+POST http://localhost:8080/api/courses
+Content-Type: application/json
+
+{
+  "courseCode": "CSE301",
+  "courseName": "Database Systems",
+  "credit": 3,
+  "semester": "Fall 2026"
+}
+
+###
+PUT http://localhost:8080/api/courses/4
+Content-Type: application/json
+
+{
+  "courseCode": "CSE301",
+  "courseName": "Database Management Systems",
+  "credit": 4,
+  "semester": "Fall 2026"
+}
+
+###
+DELETE http://localhost:8080/api/courses/4
+
+###
+GET http://localhost:8080/api/registrations
+
+###
+GET http://localhost:8080/api/registrations/1
+
+###
+POST http://localhost:8080/api/registrations
+Content-Type: application/json
+
+{
+  "studentId": 2,
+  "courseId": 1,
+  "registrationDate": "2026-12-13",
+  "status": "PENDING"
+}
+
+###
+PUT http://localhost:8080/api/registrations/5
+Content-Type: application/json
+
+{
+  "studentId": 2,
+  "courseId": 1,
+  "registrationDate": "2026-12-13",
+  "status": "APPROVED"
+}
+
+###
+DELETE http://localhost:8080/api/registrations/5
+
+###
+GET http://localhost:8080/api/reports/course-registrations
+
+###
+GET http://localhost:8080/api/reports/students/1/courses
